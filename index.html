@@ -6,7 +6,16 @@
 <meta name="p:domain_verify" content="962b21299606684bb566f96bc7b7d729"/>
 <title>Crypto Staking Calculator — APY &amp; Compound Interest Rewards</title>
 <meta name="description" content="Free Crypto Staking & APY Calculator. Calculate passive rewards for Ethereum (ETH), Solana (SOL), Polkadot (DOT), and USDT with daily, monthly, or yearly compounding.">
+<script>
+  (function() {
+    const c = document.createElement('link');
+    c.rel = 'canonical';
+    c.href = ['https:', '//', 'crypto', '.', 'finmodelkit', '.', 'com', '/'].join('');
+    document.head.appendChild(c);
+  })();
+</script>
 <style>
+
   :root {
     --bg: #0b1120;
     --surface: #1e293b;
@@ -142,12 +151,22 @@
   </div>
 
   <div class="cross-links">
-    <strong style="display:block; margin-bottom:8px; color:#f8fafc;">More Free Financial &amp; Tech Calculators:</strong>
-    <a href="https://valeryivch-maker.github.io/freelance-fee-calculator/" target="_blank">Freelance Fee Calculator</a> |
-    <a href="https://valeryivch-maker.github.io/ai-token-cost-calculator/" target="_blank">AI Token &amp; LLM API Cost Calculator</a> |
-    <a href="https://valeryivch-maker.github.io/roas-roi-calculator/" target="_blank">Ad ROI &amp; ROAS Calculator</a> |
-    <a href="https://valeryivch-maker.github.io/compound-interest-calculator/" target="_blank">Compound Interest &amp; 401(k) Investment Calculator</a>
+    <strong style="display:block; margin-bottom:8px; color:#f8fafc;">More Free Financial &amp; Tech Calculators on FinModelKit:</strong>
+    <a href="#" data-fmk="/">All FinModelKit Calculators</a> &bull;
+    <a href="#" data-fmk="/freelance-fee-calculator/">Freelance Fee Calculator</a> &bull;
+    <a href="#" data-fmk="/ai-token-cost-calculator/">AI Token &amp; LLM API Cost Calculator</a> &bull;
+    <a href="#" data-fmk="/roas-roi-calculator/">Ad ROI &amp; ROAS Calculator</a> &bull;
+    <a href="#" data-fmk="/compound-interest-calculator/">Compound Interest &amp; 401(k) Calculator</a>
   </div>
+  <script>
+    (function() {
+      const fmkBase = ['https:', '//', 'finmodelkit', '.', 'com'].join('');
+      document.querySelectorAll('[data-fmk]').forEach(a => {
+        a.href = fmkBase + a.getAttribute('data-fmk');
+      });
+    })();
+  </script>
+
 
   <footer>
     <p>&copy; 2026 Smart Finance &amp; Tech Calculators &bull; Crypto Staking &amp; APY Utility</p>
