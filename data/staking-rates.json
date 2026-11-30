@@ -1,0 +1,88 @@
+{
+  "dataset": "2026 Crypto Staking & Flexible Yield Benchmark Rates",
+  "version": "2026.11.30",
+  "last_updated": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "source_name": "FinModelKit Crypto Staking Calculator",
+  "source_url": "https://finmodelkit.com",
+  "disclaimer": "Estimated annualized percentage yields (APY) are illustrative benchmarks for educational modeling and vary by validator commission, lock-up duration, network inflation, and market conditions.",
+  "assets": [
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "network": "Ethereum Mainnet (PoS)",
+      "staking_type": "Native / Liquid Staking",
+      "estimated_apy_percent": 3.8,
+      "apy_range_percent": [3.1, 4.5],
+      "compounding_default": "daily",
+      "unbonding_period_days": 4,
+      "typical_custody": "Hardware Wallet / On-Chain Validator"
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "network": "Solana Mainnet",
+      "staking_type": "Delegated Proof-of-Stake",
+      "estimated_apy_percent": 6.8,
+      "apy_range_percent": [5.8, 7.6],
+      "compounding_default": "epoch",
+      "unbonding_period_days": 3,
+      "typical_custody": "Hardware Wallet / Native Delegation"
+    },
+    {
+      "symbol": "ADA",
+      "name": "Cardano",
+      "network": "Cardano Mainnet",
+      "staking_type": "Non-Custodial Pool Delegation",
+      "estimated_apy_percent": 3.2,
+      "apy_range_percent": [2.8, 3.9],
+      "compounding_default": "epoch",
+      "unbonding_period_days": 0,
+      "typical_custody": "Non-Custodial Hardware Wallet"
+    },
+    {
+      "symbol": "DOT",
+      "name": "Polkadot",
+      "network": "Polkadot Relay Chain",
+      "staking_type": "Nominated Proof-of-Stake (NPoS)",
+      "estimated_apy_percent": 11.5,
+      "apy_range_percent": [9.5, 13.5],
+      "compounding_default": "daily",
+      "unbonding_period_days": 28,
+      "typical_custody": "Hardware Wallet / Nomination Pool"
+    },
+    {
+      "symbol": "ATOM",
+      "name": "Cosmos Hub",
+      "network": "Cosmos Hub",
+      "staking_type": "Delegated Proof-of-Stake",
+      "estimated_apy_percent": 14.2,
+      "apy_range_percent": [12.0, 16.5],
+      "compounding_default": "daily",
+      "unbonding_period_days": 21,
+      "typical_custody": "Hardware Wallet / IBC Wallet"
+    },
+    {
+      "symbol": "USDT",
+      "name": "Tether USD (Flexible Earn)",
+      "network": "Multi-Chain Stablecoin",
+      "staking_type": "Exchange Flexible Lending / Earn",
+      "estimated_apy_percent": 6.5,
+      "apy_range_percent": [4.0, 9.0],
+      "compounding_default": "daily",
+      "unbonding_period_days": 0,
+      "typical_custody": "Regulated Exchange Account"
+    },
+    {
+      "symbol": "USDC",
+      "name": "USD Coin (Flexible Earn)",
+      "network": "Multi-Chain Stablecoin",
+      "staking_type": "Exchange / DeFi Lending",
+      "estimated_apy_percent": 5.8,
+      "apy_range_percent": [3.8, 8.2],
+      "compounding_default": "daily",
+      "unbonding_period_days": 0,
+      "typical_custody": "Regulated Exchange / Self-Custody"
+    }
+  ]
+}
