@@ -4,7 +4,7 @@
   "last_updated": "2026-11-30",
   "license": "CC-BY-4.0",
   "source_name": "FinModelKit Crypto Staking Calculator",
-  "source_url": "https://finmodelkit.com",
+  "source_url": "https://crypto.finmodelkit.com/",
   "disclaimer": "Estimated annualized percentage yields (APY) are illustrative benchmarks for educational modeling and vary by validator commission, lock-up duration, network inflation, and market conditions.",
   "assets": [
     {
