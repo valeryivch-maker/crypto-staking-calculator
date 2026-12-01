@@ -151,8 +151,19 @@
     <p>When you reinvest your staking rewards back into the pool (compounding), you begin earning interest on your interest. Daily or monthly compounding significantly boosts your effective Annual Percentage Yield (APY) over long time horizons compared to simple interest.</p>
   </div>
 
+  <div class="card" style="margin-top:24px; margin-bottom:0;">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
+      <strong style="color:#f8fafc; font-size:1.02rem;">&#128187; Embed This Free Calculator on Your Website or Blog</strong>
+      <span style="background:rgba(99,102,241,0.2); color:#a5b4fc; border:1px solid rgba(99,102,241,0.4); font-size:0.74rem; font-weight:700; padding:3px 9px; border-radius:999px;">Free HTML Widget</span>
+    </div>
+    <p style="font-size:0.88rem; color:#94a3b8; margin-bottom:12px;">Running a crypto blog, DeFi newsletter, or staking guide? Copy and paste this lightweight snippet to give your readers an instant 2026 APY calculator:</p>
+    <textarea id="embed-code-box" readonly rows="4" style="width:100%; font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.78rem; background:#0b1120; color:#e2e8f0; border:1px solid #334155; border-radius:10px; padding:10px 12px; resize:none; margin-bottom:10px;"></textarea>
+    <button type="button" id="copy-embed-btn" onclick="copyEmbedCode()" style="background:#6366f1; color:#ffffff; border:none; border-radius:8px; padding:9px 15px; font-weight:700; font-size:0.85rem; cursor:pointer;">&#128203; Copy Embed Code</button>
+  </div>
+
   <div class="cross-links">
     <strong style="display:block; margin-bottom:8px; color:#f8fafc;">More Free Financial &amp; Tech Calculators on FinModelKit:</strong>
+
     <a href="#" data-fmk="/">All FinModelKit Calculators</a> &bull;
     <a href="#" data-fmk="/freelance-fee-calculator/">Freelance Fee Calculator</a> &bull;
     <a href="#" data-fmk="/ai-token-cost-calculator/">AI Token &amp; LLM API Cost Calculator</a> &bull;
@@ -257,6 +268,32 @@ function copyShareLink() {
   calculate();
 })();
 
+(function initEmbedSnippet() {
+  const box = document.getElementById('embed-code-box');
+  if (!box) return;
+  const base = ['https:', '//', 'crypto', '.', 'finmodelkit', '.', 'com', '/'].join('');
+  const snippet = '<iframe src="' + base + 'embed.html" width="100%" height="340" frameborder="0" style="border:0;max-width:480px;border-radius:12px;" loading="lazy" title="Crypto Staking APY Calculator"></iframe>\n' +
+    '<p style="font-size:12px;margin-top:6px;">Powered by <a href="' + base + '?embed=crypto_widget" target="_blank" rel="noopener">FinModelKit Crypto Staking Calculator</a></p>';
+  box.value = snippet;
+})();
+
+function copyEmbedCode() {
+  const box = document.getElementById('embed-code-box');
+  const btn = document.getElementById('copy-embed-btn');
+  if (!box) return;
+  box.select();
+  navigator.clipboard.writeText(box.value).then(() => {
+    if (btn) {
+      btn.innerHTML = '&#10003; Embed Code Copied!';
+      btn.style.background = '#10b981';
+      setTimeout(() => {
+        btn.innerHTML = '&#128203; Copy Embed Code';
+        btn.style.background = '#6366f1';
+      }, 2000);
+    }
+  });
+}
+
 function toggleLegal(type) {
   ['privacy', 'disclaimer'].forEach(k => {
     const el = document.getElementById('legal-' + k);
@@ -266,6 +303,7 @@ function toggleLegal(type) {
   });
 }
 </script>
+
 
 
 <script>
